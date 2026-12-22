@@ -2,7 +2,7 @@
 // Created by liany on 2024-10-29.
 //
 #include <iostream>
-#include "myFile2.h"
+#include "myfile2.h"
 using namespace std;
 
 // Default constructor
